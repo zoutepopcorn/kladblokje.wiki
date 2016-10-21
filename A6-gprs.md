@@ -11,6 +11,7 @@
 
 > .> bericht
 
+Serial.println((char)26);
 _Ctrl-z + Enter (werkt niet in Android)_
 
 **Gprs**

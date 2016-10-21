@@ -6,9 +6,13 @@
 
 **Sms**
 > AT+CMGF=1
+
 > AT+CMGS=”0031612345678"
+
 > .> bericht
+
 _Ctrl-z + Enter (werkt niet in Android)_
+
 **Gprs**
 > AT+CGDCONT=1,”IP”,”free”
 

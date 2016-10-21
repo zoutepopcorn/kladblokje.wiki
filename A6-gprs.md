@@ -6,13 +6,18 @@ Inloggen (alleen met pin)
 
 **Sms**
 > AT+CMGF=1
+
 > AT+CMGS=”0031612345678"
+
 > /> bericht
 
 _Ctrl-z + Enter (werkt niet in Android)_
 
 **Gprs**
 > AT+CGDCONT=1,”IP”,”free”
+
 > AT+CSTT=”free”,”raymond”,”password”
+
 > AT+CIPSTART=”TCP”,www.google.com”,80
+
 > AT+CIFSR

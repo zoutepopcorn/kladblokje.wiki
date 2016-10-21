@@ -1,4 +1,4 @@
-Inloggen (alleen met pin)
+**Inloggen (alleen met pin)**
 > AT+CPIN=1234
 
 **Bellen**

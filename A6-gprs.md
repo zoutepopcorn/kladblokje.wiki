@@ -7,7 +7,7 @@
 **Sms**
 > AT+CMGF=1
 
-> AT+CMGS=”0031612345678"
+> AT+CMGS=0031612345678
 
 > .> bericht
 

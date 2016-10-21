@@ -5,9 +5,12 @@ Inloggen (alleen met pin)
 `ATD0031612345678`
 
 **Sms **
-`AT+CMGF=1`
-AT+CMGS=”0031612345678″ 
+AT+CMGF=1
+
+AT+CMGS=”0031612345678
+
 > bericht
+
 Ctrl-z + Enter (werkt niet in Android)`
 
 **Gprs**

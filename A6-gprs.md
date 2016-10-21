@@ -9,7 +9,7 @@ Inloggen (alleen met pin)
 
 > AT+CMGS=”0031612345678"
 
-> /> bericht
+> .> bericht
 
 _Ctrl-z + Enter (werkt niet in Android)_
 

@@ -4,12 +4,12 @@ Inloggen (alleen met pin)
 **Bellen**
 > ATD0031612345678
 
-**Sms **
+**Sms**
 > AT+CMGF=1
-> AT+CMGS=”0031612345678
-> > bericht
+> AT+CMGS=”0031612345678"
+> /> bericht
 
-Ctrl-z + Enter (werkt niet in Android)`
+_Ctrl-z + Enter (werkt niet in Android)_
 
 **Gprs**
 > AT+CGDCONT=1,”IP”,”free”

@@ -6,9 +6,9 @@ Inloggen (alleen met pin)
 
 **Sms **
 `AT+CMGF=1`
-`AT+CMGS=”0031612345678″  `
-`> bericht`
-`Ctrl-z + Enter (werkt niet in Android)`
+AT+CMGS=”0031612345678″ 
+> bericht
+Ctrl-z + Enter (werkt niet in Android)`
 
 **Gprs**
 `AT+CGDCONT=1,”IP”,”free”`

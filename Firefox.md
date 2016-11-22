@@ -1,0 +1,1 @@
+https://github.com/mdn/webextensions-examples

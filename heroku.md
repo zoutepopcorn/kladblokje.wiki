@@ -1,10 +1,10 @@
 
 
-`gt`
+`git add .`
 
 `git init`
 
+`git push heroku master`
 
 
-
-https://devcenter.heroku.com/articles/deploying-nodejss
+https://devcenter.heroku.com/articles/deploying-nodejs/

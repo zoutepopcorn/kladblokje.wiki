@@ -6,12 +6,9 @@
 
 `git push heroku master`
 
+`heroku ps:scale web=1`
+
+`git push origin master`
 
 https://devcenter.heroku.com/articles/deploying-nodejs/
 
-
-
-
-
-
-git push origin master

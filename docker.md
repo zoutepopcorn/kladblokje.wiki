@@ -13,3 +13,7 @@ docker run -t -i --device=/dev/ttyUSB0 ubuntu bash
 ```
 export ESP_ROOT=/home/esp/esp-open-sdk
 ```
+
+```
+apt-get install libusb-1.0-0-dev
+```

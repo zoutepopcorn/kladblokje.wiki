@@ -2,14 +2,14 @@
 docker exec -u 0 -it mycontainer bash
 ```
 
-
 TODO in the docker
 
-Usb
+**Usb**
 ```
 docker run -t -i --device=/dev/ttyUSB0 ubuntu bash
 ```
 
+**Variable**
 ```
 export ESP_ROOT=/home/esp/esp-open-sdk
 ```

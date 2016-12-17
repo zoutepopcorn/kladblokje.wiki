@@ -17,3 +17,9 @@ export ESP_ROOT=/home/esp/esp-open-sdk
 ```
 apt-get install libusb-1.0-0-dev
 ```
+
+**Build from Dockerfile **
+```
+sudo docker build .
+```
+

@@ -6,6 +6,7 @@
 
 **Bellen**
 > ATD0031612345678
+> ATH // ophangen
 
 **Sms**
 > AT+CMGF=1

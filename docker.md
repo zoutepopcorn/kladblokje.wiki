@@ -23,8 +23,10 @@ apt-get install libusb-1.0-0-dev
 sudo docker build .
 ```
 
-
-
+REMOVE ALL IMAGES
+```
+sudo docker rm $(sudo docker ps -a -q)
+```
 
 ALPINE
 https://github.com/yikaus/docker-alpine-bash

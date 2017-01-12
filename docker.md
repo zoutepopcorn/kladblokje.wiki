@@ -30,3 +30,9 @@ sudo docker rm $(sudo docker ps -a -q)
 
 ALPINE
 https://github.com/yikaus/docker-alpine-bash
+
+
+```
+PI
+```
+docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock hypriot/rpi-dockerui

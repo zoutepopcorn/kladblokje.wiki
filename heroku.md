@@ -15,3 +15,8 @@ var port = process.env.PORT || 8080;
 
 https://devcenter.heroku.com/articles/deploying-nodejs/
 
+
+
+heroku restart --app h11
+
+

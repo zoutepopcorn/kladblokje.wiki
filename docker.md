@@ -42,4 +42,11 @@ docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock hypriot/
 sudo docker -d -p 9000:9000 run portainer/portainer:arm
 ```
 
+**RUN ON BOOT?***
+```
+sudo docker run --restart=always -d esp32ide
+```
+
+
+
 

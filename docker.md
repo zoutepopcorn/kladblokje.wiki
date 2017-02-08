@@ -20,7 +20,7 @@ apt-get install libusb-1.0-0-dev
 
 **Build from Dockerfile **
 ```
-sudo docker build .
+sudo docker build -t naam .
 ```
 
 REMOVE ALL IMAGES

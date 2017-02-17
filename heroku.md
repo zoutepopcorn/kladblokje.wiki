@@ -12,6 +12,7 @@ var port = process.env.PORT || 8080;
 
 `heroku ps:scale web=1`
 
+`git commit -m "Your Message`
 
 
 https://devcenter.heroku.com/articles/deploying-nodejs/

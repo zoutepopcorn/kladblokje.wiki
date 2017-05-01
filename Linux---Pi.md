@@ -24,3 +24,12 @@ $CMD
 ```
 
 ```
+
+
+## Autologin
+
+ /etc/lightdm/lightdm.conf 
+
+```
+autologin-user=pi
+```

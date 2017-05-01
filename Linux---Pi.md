@@ -18,3 +18,9 @@ CMD="chromium-browser --window-size=$SIZE http://nu.nl --start-fullscreen --kios
 echo "$CMD"
 $CMD
 ```
+
+
+## Startup
+```
+
+```

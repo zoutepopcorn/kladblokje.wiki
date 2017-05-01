@@ -28,10 +28,6 @@ $CMD
 
 ## Autologin
 
- /etc/lightdm/lightdm.conf 
-
-```
-autologin-user=pi
-```
+Enter the command sudo raspi-config. Scroll down to Boot Options and select Console Autologin. Then exit the configuration menu and reboot.
 
 https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/

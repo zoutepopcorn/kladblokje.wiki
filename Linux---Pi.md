@@ -30,4 +30,8 @@ $CMD
 
 Enter the command sudo raspi-config. Scroll down to Boot Options and select Console Autologin. Then exit the configuration menu and reboot.
 
+## Startup
 https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/
+
+## Splash
+https://yingtongli.me/blog/2016/12/21/splash.html

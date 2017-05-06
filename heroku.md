@@ -1,10 +1,12 @@
 var port = process.env.PORT || 8080;
 
 `heroku create`
+or 
+`heroku create your_unique_name`
 
-`git add .`
+`git clone https://github.com/zoutepopcorn/herokuworld.git`
 
-`git init`
+`cd herokuworld`
 
 `git push heroku master`
 

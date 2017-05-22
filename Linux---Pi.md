@@ -36,6 +36,10 @@ https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-sta
 ## Splash
 https://yingtongli.me/blog/2016/12/21/splash.html
 
+config.txt
+```
+disable_splash=1 
+```
 
 ## No pi logo
 http://www.sudomod.com/forum/viewtopic.php?t=49

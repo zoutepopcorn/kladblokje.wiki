@@ -58,3 +58,10 @@ sudo plymouth-set-default-theme spinner
 ```
 sudo npm install serialport --unsafe-perm --build-from-source
 ```
+
+```
+var SerialPort = require("serialport");
+var port = new SerialPort("/dev/tty-usbserial1", {
+  baudRate: 57600
+});
+```

@@ -52,3 +52,9 @@ sudo apt-get install -y nodejs
 ```
 sudo plymouth-set-default-theme spinner
 ```
+
+
+### Node.js start
+```
+sudo npm install serialport --unsafe-perm --build-from-source
+```

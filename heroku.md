@@ -24,5 +24,7 @@ https://devcenter.heroku.com/articles/deploying-nodejs/
 heroku restart --app h11
 
 
-
 git add -A && git commit -m "Your Message"
+
+
+`heroku logs --tail`
